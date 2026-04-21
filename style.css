@@ -155,3 +155,59 @@ body {
   box-sizing: border-box;
   font-size: 1.2rem;
 }
+.contact-form button {
+  background-color: #d6a266;
+  color: white;
+  font-size: 1.3rem;
+  font-weight: bold;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+}
+.post-card p {
+  font-size: 1.4rem;
+  color: #333;
+  line-height: 1.6;
+}
+.post-card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+.contact-section p {
+  font-size: 1.3rem;
+  line-height: 1.5;
+}
+.contact-form input,
+.contact-form textarea {
+  font-size: 1.3rem;
+}
+.main-footer {
+  background-color: #333;
+  color: white;
+  padding: 50px 40px;
+  margin-top: 60px;
+  display: flex;
+  justify-content: flex-end;
+  text-align: right;
+}
+.footer-info h3 {
+  color: #8fc073;
+  font-size: 1.6rem;
+}
+.footer-info ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-info ul li a {
+  color: #fff;
+  font-size: 1.3rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-info ul li a:hover {
+  color: #d6a266;
+}
